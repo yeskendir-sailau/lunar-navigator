@@ -1,27 +1,27 @@
 {
   "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_artifact_impacts.html": {
     "changed": null,
-    "checked": "2026-12-17 12:40 UTC",
+    "checked": "2026-12-18 12:17 UTC",
     "hash": "2f8ad0ec340cf8ae9e141df3c1cf787b100ef5339966ba600afcfa2ab72de0fa"
   },
   "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_sites.html": {
     "changed": null,
-    "checked": "2026-12-17 12:40 UTC",
+    "checked": "2026-12-18 12:17 UTC",
     "hash": "b335fafbd69e628aa59516ce593d369f4e77ea06eb4a1dc9392f13460e0317e6"
   },
   "https://ssd.jpl.nasa.gov/horizons/": {
     "changed": null,
-    "checked": "2026-12-17 12:40 UTC",
+    "checked": "2026-12-18 12:17 UTC",
     "hash": "cb067c16e6db72d70a6f4f7aab69c5f0a5d81dfc8139812f0d281d94e1af0ff5"
   },
   "https://svs.gsfc.nasa.gov/4720": {
-    "changed": "2026-12-17 12:40 UTC",
-    "checked": "2026-12-17 12:40 UTC",
-    "hash": "95b83813fd426111396ebd154f68abd11374741c5b125ad422053fbaa882604f"
+    "changed": "2026-12-18 12:17 UTC",
+    "checked": "2026-12-18 12:17 UTC",
+    "hash": "8b9c69364b529808fa32e40f63411a05ca2e732e26a1fc615a0eeba8103245e1"
   },
   "https://www.nasa.gov/pdf/617743main_NASA-USG_LUNAR_HISTORIC_SITES_RevA-508.pdf": {
     "changed": null,
-    "checked": "2026-12-17 12:40 UTC",
+    "checked": "2026-12-18 12:17 UTC",
     "hash": "01b92b7884d1fc5ffbeb39cf8388197981f002648195105a519915adb16a34e3"
   }
 }
